@@ -1,0 +1,37 @@
+[
+  {
+    "t_ms": 0,
+    "state": "IDLE",
+    "animation": "Idle",
+    "direction": 0,
+    "x": 80.0
+  },
+  {
+    "t_ms": 9800,
+    "state": "WALK",
+    "animation": "Walk",
+    "direction": 2,
+    "x": 79.5
+  },
+  {
+    "t_ms": 16100,
+    "state": "WALK",
+    "animation": "Walk",
+    "direction": 6,
+    "x": 18.0
+  },
+  {
+    "t_ms": 18000,
+    "state": "PLAY",
+    "animation": "Pose",
+    "direction": 1,
+    "x": 36.2
+  },
+  {
+    "t_ms": 23300,
+    "state": "SLEEP",
+    "animation": "Laying",
+    "direction": 1,
+    "x": 36.2
+  }
+]

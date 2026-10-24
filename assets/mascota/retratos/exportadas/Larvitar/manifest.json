@@ -1,0 +1,185 @@
+{
+  "character": "Larvitar",
+  "source_image": "D:\\PETSuriOS\\assets\\mascota\\retratos\\originales\\Larvitar portraits.png",
+  "cell_size": {
+    "width": 40,
+    "height": 40
+  },
+  "count": 17,
+  "formats": {
+    "rgb565": "2 bytes per pixel, big-endian, RGB565",
+    "mask": "1 byte per pixel, 0 transparent / 255 visible"
+  },
+  "portraits": [
+    {
+      "name": "Larvitar_Portrait_Normal",
+      "row": 0,
+      "column": 0,
+      "width": 40,
+      "height": 40,
+      "png": "Larvitar_Portrait_Normal.png",
+      "rgb565": "rgb565/Larvitar_Portrait_Normal.bin",
+      "mask": "mask/Larvitar_Portrait_Normal.bin"
+    },
+    {
+      "name": "Larvitar_Portrait_Happy",
+      "row": 0,
+      "column": 1,
+      "width": 40,
+      "height": 40,
+      "png": "Larvitar_Portrait_Happy.png",
+      "rgb565": "rgb565/Larvitar_Portrait_Happy.bin",
+      "mask": "mask/Larvitar_Portrait_Happy.bin"
+    },
+    {
+      "name": "Larvitar_Portrait_Pain",
+      "row": 0,
+      "column": 2,
+      "width": 40,
+      "height": 40,
+      "png": "Larvitar_Portrait_Pain.png",
+      "rgb565": "rgb565/Larvitar_Portrait_Pain.bin",
+      "mask": "mask/Larvitar_Portrait_Pain.bin"
+    },
+    {
+      "name": "Larvitar_Portrait_Angry",
+      "row": 0,
+      "column": 3,
+      "width": 40,
+      "height": 40,
+      "png": "Larvitar_Portrait_Angry.png",
+      "rgb565": "rgb565/Larvitar_Portrait_Angry.bin",
+      "mask": "mask/Larvitar_Portrait_Angry.bin"
+    },
+    {
+      "name": "Larvitar_Portrait_Worried",
+      "row": 0,
+      "column": 4,
+      "width": 40,
+      "height": 40,
+      "png": "Larvitar_Portrait_Worried.png",
+      "rgb565": "rgb565/Larvitar_Portrait_Worried.bin",
+      "mask": "mask/Larvitar_Portrait_Worried.bin"
+    },
+    {
+      "name": "Larvitar_Portrait_Sad",
+      "row": 1,
+      "column": 0,
+      "width": 40,
+      "height": 40,
+      "png": "Larvitar_Portrait_Sad.png",
+      "rgb565": "rgb565/Larvitar_Portrait_Sad.bin",
+      "mask": "mask/Larvitar_Portrait_Sad.bin"
+    },
+    {
+      "name": "Larvitar_Portrait_Crying",
+      "row": 1,
+      "column": 1,
+      "width": 40,
+      "height": 40,
+      "png": "Larvitar_Portrait_Crying.png",
+      "rgb565": "rgb565/Larvitar_Portrait_Crying.bin",
+      "mask": "mask/Larvitar_Portrait_Crying.bin"
+    },
+    {
+      "name": "Larvitar_Portrait_Shouting",
+      "row": 1,
+      "column": 2,
+      "width": 40,
+      "height": 40,
+      "png": "Larvitar_Portrait_Shouting.png",
+      "rgb565": "rgb565/Larvitar_Portrait_Shouting.bin",
+      "mask": "mask/Larvitar_Portrait_Shouting.bin"
+    },
+    {
+      "name": "Larvitar_Portrait_Teary-Eyed",
+      "row": 1,
+      "column": 3,
+      "width": 40,
+      "height": 40,
+      "png": "Larvitar_Portrait_Teary-Eyed.png",
+      "rgb565": "rgb565/Larvitar_Portrait_Teary-Eyed.bin",
+      "mask": "mask/Larvitar_Portrait_Teary-Eyed.bin"
+    },
+    {
+      "name": "Larvitar_Portrait_Determined",
+      "row": 1,
+      "column": 4,
+      "width": 40,
+      "height": 40,
+      "png": "Larvitar_Portrait_Determined.png",
+      "rgb565": "rgb565/Larvitar_Portrait_Determined.bin",
+      "mask": "mask/Larvitar_Portrait_Determined.bin"
+    },
+    {
+      "name": "Larvitar_Portrait_Joyous",
+      "row": 2,
+      "column": 0,
+      "width": 40,
+      "height": 40,
+      "png": "Larvitar_Portrait_Joyous.png",
+      "rgb565": "rgb565/Larvitar_Portrait_Joyous.bin",
+      "mask": "mask/Larvitar_Portrait_Joyous.bin"
+    },
+    {
+      "name": "Larvitar_Portrait_Inspired",
+      "row": 2,
+      "column": 1,
+      "width": 40,
+      "height": 40,
+      "png": "Larvitar_Portrait_Inspired.png",
+      "rgb565": "rgb565/Larvitar_Portrait_Inspired.bin",
+      "mask": "mask/Larvitar_Portrait_Inspired.bin"
+    },
+    {
+      "name": "Larvitar_Portrait_Surprised",
+      "row": 2,
+      "column": 2,
+      "width": 40,
+      "height": 40,
+      "png": "Larvitar_Portrait_Surprised.png",
+      "rgb565": "rgb565/Larvitar_Portrait_Surprised.bin",
+      "mask": "mask/Larvitar_Portrait_Surprised.bin"
+    },
+    {
+      "name": "Larvitar_Portrait_Dizzy",
+      "row": 2,
+      "column": 3,
+      "width": 40,
+      "height": 40,
+      "png": "Larvitar_Portrait_Dizzy.png",
+      "rgb565": "rgb565/Larvitar_Portrait_Dizzy.bin",
+      "mask": "mask/Larvitar_Portrait_Dizzy.bin"
+    },
+    {
+      "name": "Larvitar_Portrait_Sigh",
+      "row": 3,
+      "column": 1,
+      "width": 40,
+      "height": 40,
+      "png": "Larvitar_Portrait_Sigh.png",
+      "rgb565": "rgb565/Larvitar_Portrait_Sigh.bin",
+      "mask": "mask/Larvitar_Portrait_Sigh.bin"
+    },
+    {
+      "name": "Larvitar_Portrait_Stunned",
+      "row": 3,
+      "column": 2,
+      "width": 40,
+      "height": 40,
+      "png": "Larvitar_Portrait_Stunned.png",
+      "rgb565": "rgb565/Larvitar_Portrait_Stunned.bin",
+      "mask": "mask/Larvitar_Portrait_Stunned.bin"
+    },
+    {
+      "name": "Larvitar_Portrait_Special3",
+      "row": 3,
+      "column": 4,
+      "width": 40,
+      "height": 40,
+      "png": "Larvitar_Portrait_Special3.png",
+      "rgb565": "rgb565/Larvitar_Portrait_Special3.bin",
+      "mask": "mask/Larvitar_Portrait_Special3.bin"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "t_ms": 0,
+    "state": "IDLE",
+    "animation": "Idle",
+    "direction": 0,
+    "x": 80.0
+  },
+  {
+    "t_ms": 11500,
+    "state": "WALK",
+    "animation": "Walk",
+    "direction": 6,
+    "x": 80.1
+  },
+  {
+    "t_ms": 14600,
+    "state": "IDLE",
+    "animation": "Idle",
+    "direction": 6,
+    "x": 126.5
+  },
+  {
+    "t_ms": 20000,
+    "state": "WALK",
+    "animation": "Walk",
+    "direction": 2,
+    "x": 126.3
+  }
+]

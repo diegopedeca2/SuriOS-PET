@@ -1,0 +1,11 @@
+<resources>
+    <color name="surios_night">#05070D</color>
+    <color name="surios_panel">#101827</color>
+    <color name="surios_panel_pressed">#193044</color>
+    <color name="surios_cyan">#7EF6D7</color>
+    <color name="surios_blue">#72A7FF</color>
+    <color name="surios_lilac">#C8B8FF</color>
+    <color name="surios_text">#F4F7FF</color>
+    <color name="surios_muted">#91A0B8</color>
+    <color name="surios_warning">#FFCB73</color>
+</resources>

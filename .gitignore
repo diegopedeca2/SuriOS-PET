@@ -1,0 +1,16 @@
+# Python
+**/__pycache__/
+*.py[cod]
+
+# Android Studio / Gradle
+.idea/
+*.iml
+work/wearos/.gradle/
+work/wearos/build/
+work/wearos/wear/build/
+work/wearos/local.properties
+
+# Local/editor files
+*.log
+Thumbs.db
+.DS_Store

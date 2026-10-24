@@ -1,0 +1,203 @@
+{
+  "target_display": {
+    "width": 160,
+    "height": 80,
+    "orientation": "landscape"
+  },
+  "mascots": [
+    {
+      "name": "Aegislash",
+      "animation_source": "D:\\PETSuriOS\\assets\\mascota\\animaciones\\originales\\Aegislash sprites.zip",
+      "portrait_source": "D:\\PETSuriOS\\assets\\mascota\\retratos\\originales\\Aegislahs portraits.png",
+      "portrait_match_score": 0.8889,
+      "unique_animations": 12,
+      "aliases": {},
+      "animation_frames": 910,
+      "portraits": 2,
+      "animation_manifest": "D:\\PETSuriOS\\assets\\mascota\\animaciones\\exportadas\\Aegislash\\manifest.json",
+      "portrait_manifest": "D:\\PETSuriOS\\assets\\mascota\\retratos\\exportadas\\Aegislash\\manifest.json"
+    },
+    {
+      "name": "Beldum",
+      "animation_source": "D:\\PETSuriOS\\assets\\mascota\\animaciones\\originales\\Beldum sprites.zip",
+      "portrait_source": "D:\\PETSuriOS\\assets\\mascota\\retratos\\originales\\Beldum portraits.png",
+      "portrait_match_score": 1.0,
+      "unique_animations": 10,
+      "aliases": {
+        "Strike": "Attack",
+        "Shoot": "Charge",
+        "Twirl": "Rotate"
+      },
+      "animation_frames": 718,
+      "portraits": 32,
+      "animation_manifest": "D:\\PETSuriOS\\assets\\mascota\\animaciones\\exportadas\\Beldum\\manifest.json",
+      "portrait_manifest": "D:\\PETSuriOS\\assets\\mascota\\retratos\\exportadas\\Beldum\\manifest.json"
+    },
+    {
+      "name": "Groudon",
+      "animation_source": "D:\\PETSuriOS\\assets\\mascota\\animaciones\\originales\\Groudon sprites.zip",
+      "portrait_source": "D:\\PETSuriOS\\assets\\mascota\\retratos\\originales\\Groudon portraits.png",
+      "portrait_match_score": 1.0,
+      "unique_animations": 12,
+      "aliases": {
+        "Strike": "Attack",
+        "Rumble": "Emit"
+      },
+      "animation_frames": 882,
+      "portraits": 17,
+      "animation_manifest": "D:\\PETSuriOS\\assets\\mascota\\animaciones\\exportadas\\Groudon\\manifest.json",
+      "portrait_manifest": "D:\\PETSuriOS\\assets\\mascota\\retratos\\exportadas\\Groudon\\manifest.json"
+    },
+    {
+      "name": "Larvitar",
+      "animation_source": "D:\\PETSuriOS\\assets\\mascota\\animaciones\\originales\\Larvitar sprites.zip",
+      "portrait_source": "D:\\PETSuriOS\\assets\\mascota\\retratos\\originales\\Larvitar portraits.png",
+      "portrait_match_score": 1.0,
+      "unique_animations": 33,
+      "aliases": {
+        "Strike": "Attack",
+        "Twirl": "Rotate"
+      },
+      "animation_frames": 1140,
+      "portraits": 17,
+      "animation_manifest": "D:\\PETSuriOS\\assets\\mascota\\animaciones\\exportadas\\Larvitar\\manifest.json",
+      "portrait_manifest": "D:\\PETSuriOS\\assets\\mascota\\retratos\\exportadas\\Larvitar\\manifest.json"
+    },
+    {
+      "name": "Lugia",
+      "animation_source": "D:\\PETSuriOS\\assets\\mascota\\animaciones\\originales\\Lugia sprites.zip",
+      "portrait_source": "D:\\PETSuriOS\\assets\\mascota\\retratos\\originales\\Lugia portraits.png",
+      "portrait_match_score": 1.0,
+      "unique_animations": 12,
+      "aliases": {
+        "Strike": "Attack"
+      },
+      "animation_frames": 746,
+      "portraits": 17,
+      "animation_manifest": "D:\\PETSuriOS\\assets\\mascota\\animaciones\\exportadas\\Lugia\\manifest.json",
+      "portrait_manifest": "D:\\PETSuriOS\\assets\\mascota\\retratos\\exportadas\\Lugia\\manifest.json"
+    },
+    {
+      "name": "Metagross",
+      "animation_source": "D:\\PETSuriOS\\assets\\mascota\\animaciones\\originales\\Metagross sprites.zip",
+      "portrait_source": "D:\\PETSuriOS\\assets\\mascota\\retratos\\originales\\Metragross portraits.png",
+      "portrait_match_score": 0.9474,
+      "unique_animations": 12,
+      "aliases": {
+        "Twirl": "Rotate"
+      },
+      "animation_frames": 826,
+      "portraits": 16,
+      "animation_manifest": "D:\\PETSuriOS\\assets\\mascota\\animaciones\\exportadas\\Metagross\\manifest.json",
+      "portrait_manifest": "D:\\PETSuriOS\\assets\\mascota\\retratos\\exportadas\\Metagross\\manifest.json"
+    },
+    {
+      "name": "Mew",
+      "animation_source": "D:\\PETSuriOS\\assets\\mascota\\animaciones\\originales\\Mew sprites.zip",
+      "portrait_source": "D:\\PETSuriOS\\assets\\mascota\\retratos\\originales\\Mew portraits.png",
+      "portrait_match_score": 1.0,
+      "unique_animations": 34,
+      "aliases": {
+        "Strike": "Attack"
+      },
+      "animation_frames": 1215,
+      "portraits": 16,
+      "animation_manifest": "D:\\PETSuriOS\\assets\\mascota\\animaciones\\exportadas\\Mew\\manifest.json",
+      "portrait_manifest": "D:\\PETSuriOS\\assets\\mascota\\retratos\\exportadas\\Mew\\manifest.json"
+    },
+    {
+      "name": "Mimikyu",
+      "animation_source": "D:\\PETSuriOS\\assets\\mascota\\animaciones\\originales\\Mimikyu sprites.zip",
+      "portrait_source": "D:\\PETSuriOS\\assets\\mascota\\retratos\\originales\\Mimikyu portraits.png",
+      "portrait_match_score": 1.0,
+      "unique_animations": 12,
+      "aliases": {
+        "Twirl": "Rotate"
+      },
+      "animation_frames": 786,
+      "portraits": 36,
+      "animation_manifest": "D:\\PETSuriOS\\assets\\mascota\\animaciones\\exportadas\\Mimikyu\\manifest.json",
+      "portrait_manifest": "D:\\PETSuriOS\\assets\\mascota\\retratos\\exportadas\\Mimikyu\\manifest.json"
+    },
+    {
+      "name": "Munchlax",
+      "animation_source": "D:\\PETSuriOS\\assets\\mascota\\animaciones\\originales\\Munchlax sprites.zip",
+      "portrait_source": "D:\\PETSuriOS\\assets\\mascota\\retratos\\originales\\Munchlax portraits.png",
+      "portrait_match_score": 1.0,
+      "unique_animations": 35,
+      "aliases": {},
+      "animation_frames": 1316,
+      "portraits": 17,
+      "animation_manifest": "D:\\PETSuriOS\\assets\\mascota\\animaciones\\exportadas\\Munchlax\\manifest.json",
+      "portrait_manifest": "D:\\PETSuriOS\\assets\\mascota\\retratos\\exportadas\\Munchlax\\manifest.json"
+    },
+    {
+      "name": "Regidrago",
+      "animation_source": "D:\\PETSuriOS\\assets\\mascota\\animaciones\\originales\\Regidrago sprites.zip",
+      "portrait_source": "D:\\PETSuriOS\\assets\\mascota\\retratos\\originales\\Regidrago portraits.png",
+      "portrait_match_score": 1.0,
+      "unique_animations": 11,
+      "aliases": {
+        "Strike": "Attack"
+      },
+      "animation_frames": 786,
+      "portraits": 32,
+      "animation_manifest": "D:\\PETSuriOS\\assets\\mascota\\animaciones\\exportadas\\Regidrago\\manifest.json",
+      "portrait_manifest": "D:\\PETSuriOS\\assets\\mascota\\retratos\\exportadas\\Regidrago\\manifest.json"
+    },
+    {
+      "name": "Snorlax",
+      "animation_source": "D:\\PETSuriOS\\assets\\mascota\\animaciones\\originales\\Snorlax sprites.zip",
+      "portrait_source": "D:\\PETSuriOS\\assets\\mascota\\retratos\\originales\\Snorlax portraits.png",
+      "portrait_match_score": 1.0,
+      "unique_animations": 12,
+      "aliases": {
+        "Twirl": "Rotate"
+      },
+      "animation_frames": 818,
+      "portraits": 16,
+      "animation_manifest": "D:\\PETSuriOS\\assets\\mascota\\animaciones\\exportadas\\Snorlax\\manifest.json",
+      "portrait_manifest": "D:\\PETSuriOS\\assets\\mascota\\retratos\\exportadas\\Snorlax\\manifest.json"
+    },
+    {
+      "name": "Tyranitar",
+      "animation_source": "D:\\PETSuriOS\\assets\\mascota\\animaciones\\originales\\Tyranitar sprites.zip",
+      "portrait_source": "D:\\PETSuriOS\\assets\\mascota\\retratos\\originales\\Tyranitar portraits.png",
+      "portrait_match_score": 1.0,
+      "unique_animations": 12,
+      "aliases": {
+        "Twirl": "Rotate"
+      },
+      "animation_frames": 794,
+      "portraits": 16,
+      "animation_manifest": "D:\\PETSuriOS\\assets\\mascota\\animaciones\\exportadas\\Tyranitar\\manifest.json",
+      "portrait_manifest": "D:\\PETSuriOS\\assets\\mascota\\retratos\\exportadas\\Tyranitar\\manifest.json"
+    },
+    {
+      "name": "Victini",
+      "animation_source": "D:\\PETSuriOS\\assets\\mascota\\animaciones\\originales\\Victini sprites.zip",
+      "portrait_source": "D:\\PETSuriOS\\assets\\mascota\\retratos\\originales\\Victini portraits.png",
+      "portrait_match_score": 1.0,
+      "unique_animations": 13,
+      "aliases": {},
+      "animation_frames": 1042,
+      "portraits": 17,
+      "animation_manifest": "D:\\PETSuriOS\\assets\\mascota\\animaciones\\exportadas\\Victini\\manifest.json",
+      "portrait_manifest": "D:\\PETSuriOS\\assets\\mascota\\retratos\\exportadas\\Victini\\manifest.json"
+    },
+    {
+      "name": "SCARAX",
+      "status": "generated_first_pass",
+      "animation_source": "D:\\PETSuriOS\\assets\\mascota\\SCARAX\\originales",
+      "portrait_source": "D:\\PETSuriOS\\assets\\mascota\\SCARAX\\originales\\SCARAX_direction_sheet_generated.png",
+      "portrait_match_score": 1.0,
+      "unique_animations": 7,
+      "aliases": {},
+      "animation_frames": 19,
+      "portraits": 6,
+      "animation_manifest": "D:\\PETSuriOS\\assets\\mascota\\animaciones\\exportadas\\SCARAX\\manifest.json",
+      "portrait_manifest": "D:\\PETSuriOS\\assets\\mascota\\retratos\\exportadas\\SCARAX\\manifest.json"
+    }
+  ],
+  "unmatched_portraits": []
+}
